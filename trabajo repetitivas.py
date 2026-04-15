@@ -1,4 +1,7 @@
 #actividad 1
+#subiendo practica del
+#trabajo practico
+#(si es necesario que hayan cambios hagan un comit o creen una rama)
 
 nombre = input("ingrese su nombre: ")
 while nombre == "" or not nombre.isalpha() :
