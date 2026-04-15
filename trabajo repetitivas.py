@@ -105,7 +105,7 @@ while menu:
 #en este punto es divertido corregir y buscar errores,pero fue realmente complicado para mi poder indentar correctamente el if y while,pero pude corregirlo
 
 # actividad 3
-nombre = input("ingrese su nombre: ")
+nombre_real = input("ingrese su nombre")
 menu = True
 
 lunes1 = lunes2 = lunes3 = lunes4 = ""
